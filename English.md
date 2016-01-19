@@ -10,3 +10,7 @@
 * ubiquitous  
 present, appearing, or found everywhere.  
 "his ubiquitous influence was felt by all the family"
+
+*li·aise
+lēˈāz/Submit  
+establish a working relationship, typically in order to cooperate on a matter of mutual concern.
