@@ -7,6 +7,6 @@
 2.without hesitation or reservation; unequivocally.  
 "in those early days I'd just flat out vote against foreign aid"
 
-* ubiquitous
-present, appearing, or found everywhere.
+* ubiquitous  
+present, appearing, or found everywhere.  
 "his ubiquitous influence was felt by all the family"
