@@ -14,3 +14,20 @@ present, appearing, or found everywhere.
 * li·aise
 /lēˈāz/  
 establish a working relationship, typically in order to cooperate on a matter of mutual concern.
+
+* go along for the ride  
+To attend some event or participate in some activity without playing an active or central role in the proceedings. John's receiving an award for his work overseas tonight, so I thought I'd go along for the ride.   
+I'm going along for the ride to my friends' book club meeting later to see if I want to become a member.
+
+* trove  
+a store of valuable or delightful things.  
+"the museum's trove of antique treasure"
+
+* bog down  
+
+* carriage
+
+* caveat  
+
+
+
