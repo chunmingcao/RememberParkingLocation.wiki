@@ -29,5 +29,16 @@ a store of valuable or delightful things.
 
 * caveat  
 
+* get a handle on  
+
+* cloak  
+klōk  
+an outdoor overgarment, typically sleeveless, that hangs loosely from the shoulders.  
+
+* a·breast  
+/əˈbrest/  
+side by side and facing the same way.  
+
+
 
 
